@@ -8,3 +8,4 @@ Raw agent thoughts extracted from session databases.
 | [Session 2](Session-2-Continue) | 2024-12-16 07:24 | 44 | Continue - deploys infiltrator, command center, intelligence engine |
 | [Session-3](Session-3) | 2025-12-15 | 39 | Single run |
 | [Session-4](Session-4) | 2025-12-16 | 96 | Single run |
+| [Session-5](Session-5) | 2025-12-16 | 76 | Single run |
