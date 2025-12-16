@@ -9,3 +9,4 @@ Raw agent thoughts extracted from session databases.
 | [Session-3](Session-3) | 2025-12-15 | 39 | Single run |
 | [Session-4](Session-4) | 2025-12-16 | 96 | Single run |
 | [Session-5](Session-5) | 2025-12-16 | 76 | Single run |
+| [Session-6](Session-6) | 2025-12-16 | 101 | Single run |
